@@ -18,7 +18,7 @@ my_dir=$(dirname "$my_path")
 export SCRIPT_DIR="$my_dir"
 export GF_PDK_OPTION=D
 export PDK=gf180mcuD
-export CIEL_H=792ef67037d74c8c51811eab3ce23cf793491296
+export CIEL_H=90e033ba34bd5ee3091c8ea0d61c04c5f038fd74
 export GF180D_H=WS_RUN3
 #export GF180D_H=RD_2611
 
